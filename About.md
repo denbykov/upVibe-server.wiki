@@ -2,5 +2,5 @@ The upVibe-server is part of an upVibe project. From the client's point of view 
 The server's main obligations are:
 * Access management
 * Tasks redirection to the workers
-* Execution of simple tasks(e.g. messaging between users)  
+* Execution of simple tasks(e.g. messaging between users)<br/>
 The client is located in the following repository: https://github.com/denbykov/upVibe-client
